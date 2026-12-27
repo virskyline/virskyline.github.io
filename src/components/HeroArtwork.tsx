@@ -17,7 +17,7 @@ export default function HeroArtwork() {
       <div className="orbit-ring" aria-hidden="true"/>
       <div className="orbit-earth" aria-hidden="true"><Globe2 className="h-10 w-10 text-[#55dfff]/60"/></div>
       <div className="portrait-frame">
-        <img src="/hero-developer.png" alt="Pixel-art developer portrait with neon purple and cyan lighting" className="developer-portrait" />
+        <img src="/hero-developer.svg" alt="Pixel-art developer portrait with neon purple and cyan lighting" className="developer-portrait" />
       </div>
       <div className="float-panel code-panel" aria-hidden="true">
         <div className="panel-heading"><Code2 size={22}/><span>CODE / BUILD</span></div>
