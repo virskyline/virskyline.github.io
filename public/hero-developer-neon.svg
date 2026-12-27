@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" fill="none">
+<defs>
+ <linearGradient id="ring" x1="85" y1="100" x2="640" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#d946ef"/><stop offset=".48" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+ <radialGradient id="earth"><stop stop-color="#164eaa" stop-opacity=".55"/><stop offset="1" stop-color="#020817" stop-opacity="0"/></radialGradient>
+ <linearGradient id="coat" x1="260" y1="350" x2="500" y2="700"><stop stop-color="#18234a"/><stop offset="1" stop-color="#030817"/></linearGradient>
+ <linearGradient id="skin" x1="300" y1="240" x2="430" y2="400"><stop stop-color="#f5c2a8"/><stop offset="1" stop-color="#97627b"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<circle cx="360" cy="370" r="320" stroke="url(#ring)" stroke-width="5" opacity=".95" filter="url(#glow)"/>
+<circle cx="360" cy="370" r="270" fill="url(#earth)"/>
+<circle cx="360" cy="370" r="268" stroke="#38bdf8" stroke-opacity=".22" stroke-dasharray="2 8"/>
+<g opacity=".42" fill="#60a5fa"><circle cx="190" cy="190" r="2"/><circle cx="224" cy="160" r="2"/><circle cx="275" cy="130" r="2"/><circle cx="440" cy="130" r="2"/><circle cx="510" cy="190" r="2"/><circle cx="535" cy="245" r="2"/><circle cx="180" cy="420" r="2"/><circle cx="535" cy="430" r="2"/></g>
+<ellipse cx="360" cy="680" rx="260" ry="35" fill="#2563eb" opacity=".2" filter="url(#blur)"/>
+<!-- floating code panel -->
+<g class="float-a"><rect x="35" y="220" width="180" height="145" rx="18" fill="#101a3b" fill-opacity=".78" stroke="#c084fc" stroke-width="2"/><text x="58" y="255" fill="#e9d5ff" font-size="25" font-family="monospace">&lt;/&gt;</text><path d="M60 280h125M60 300h95M60 320h115M60 340h72" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/></g>
+<!-- browser panel -->
+<g class="float-b"><rect x="505" y="230" width="178" height="150" rx="18" fill="#0b1b3b" fill-opacity=".82" stroke="#67e8f9" stroke-width="2"/><path d="M525 260h135" stroke="#67e8f9" stroke-width="4" stroke-linecap="round"/><circle cx="527" cy="246" r="4" fill="#67e8f9"/><circle cx="543" cy="246" r="4" fill="#67e8f9"/><rect x="525" y="278" width="65" height="55" rx="6" fill="#2563eb" fill-opacity=".35"/><path d="m530 323 20-22 15 13 12-10 13 19" stroke="#67e8f9" stroke-width="3"/><path d="M605 288h55M605 305h42M525 348h135" stroke="#93c5fd" stroke-width="5" stroke-linecap="round"/></g>
+<!-- mobile panel -->
+<g class="float-c"><rect x="55" y="420" width="82" height="145" rx="17" fill="#101a3b" stroke="#a78bfa" stroke-width="3"/><rect x="68" y="440" width="56" height="98" rx="5" fill="#172554"/><path d="M83 453h26M84 516l12-14 10 8 8-12" stroke="#c4b5fd" stroke-width="3"/></g>
+<!-- cloud -->
+<g class="float-b" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M535 465c-2-20 14-33 32-29 8-26 48-27 58 1 21-1 31 28 15 42h-88c-11 0-18-5-17-14Z"/><path d="M585 485v30m-12-12 12 12 12-12"/></g>
+<!-- developer silhouette -->
+<path d="M190 680c10-130 45-225 130-254l42-16 47 0 53 20c80 31 115 123 126 250Z" fill="url(#coat)" stroke="#243b73" stroke-width="3"/>
+<path d="M280 420c-8-50 3-124 24-155 17-25 44-37 78-37 48 0 80 32 88 79 7 44-3 95-24 124-18 25-45 42-77 40-43-2-79-21-89-51Z" fill="url(#skin)" stroke="#7c5b8d" stroke-width="3"/>
+<path d="M275 318c-9-76 26-139 102-146 77-8 124 45 109 126l-10 40-16-56-21-25-72 9-72 57-14 30Z" fill="#090d20" stroke="#49336f" stroke-width="5"/>
+<path d="M282 302c24-31 55-53 89-58 32-4 61 5 89 26l-4 38c-28-15-53-21-83-16-30 5-56 20-81 43Z" fill="#080c1b"/>
+<path d="M292 310c26-16 51-21 77-17l-3 38c-29 4-53 10-76 22Z" fill="#080d25" stroke="#8b5cf6" stroke-width="4"/>
+<path d="M377 293c29-8 56-3 79 12l-8 39c-25-11-48-15-74-12Z" fill="#080d25" stroke="#38bdf8" stroke-width="4"/>
+<path d="M360 342c8 6 17 7 26 1" stroke="#71445b" stroke-width="4" stroke-linecap="round"/>
+<path d="M325 418c20 20 46 30 74 30 26 0 49-11 67-30l-9 62-60 38-64-37Z" fill="#111a36"/>
+<path d="M264 455c-45 20-72 60-86 115l-20 110h190l-16-160Z" fill="#101832" stroke="#263b70" stroke-width="3"/>
+<path d="M460 455c50 19 82 65 96 120l18 105H390l17-160Z" fill="#101832" stroke="#263b70" stroke-width="3"/>
+<path d="M293 470l-32 18 22 18 37-13M462 475l32 20-22 18-38-13" stroke="#a855f7" stroke-width="8" stroke-linecap="round"/>
+<!-- server card -->
+<g class="float-c"><rect x="545" y="530" width="130" height="112" rx="15" fill="#0b1835" stroke="#38bdf8" stroke-width="2"/><g stroke="#67e8f9" stroke-width="3" fill="none"><rect x="562" y="548" width="96" height="22" rx="5"/><rect x="562" y="581" width="96" height="22" rx="5"/><rect x="562" y="614" width="96" height="16" rx="5"/></g><g fill="#c4b5fd"><circle cx="575" cy="559" r="3"/><circle cx="575" cy="592" r="3"/><circle cx="575" cy="622" r="3"/></g></g>
+<!-- tech icons baseline -->
+<path d="M205 700h310" stroke="#93c5fd" stroke-opacity=".35"/><g stroke="#dbeafe" stroke-width="2.5" fill="none" opacity=".85"><rect x="240" y="716" width="27" height="19" rx="2"/><path d="M253 735v8m-9 0h18"/><rect x="300" y="713" width="16" height="28" rx="3"/><path d="M306 736h4"/><path d="m360 716 18-10 18 10-18 10Z m0 8 18 10 18-10"/><path d="M430 727c-10 0-13-12-5-17 2-11 20-13 25-2 12-2 16 16 4 19Z"/><path d="m480 713 14 5v10c0 10-14 17-14 17s-14-7-14-17v-10Z m-6 14 5 5 10-11"/></g>
+<style>
+.float-a{animation:driftA 6s ease-in-out infinite}.float-b{animation:driftB 7s ease-in-out infinite}.float-c{animation:driftC 8s ease-in-out infinite}
+@keyframes driftA{50%{transform:translateY(-9px)}}@keyframes driftB{50%{transform:translateY(10px)}}@keyframes driftC{50%{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){.float-a,.float-b,.float-c{animation:none}}
+</style></svg>
