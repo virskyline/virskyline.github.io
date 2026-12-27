@@ -14,7 +14,7 @@ const Hero = () => (
       <div className="grid items-center gap-8 lg:grid-cols-[1.02fr_.98fr] lg:gap-5">
         <div className="mx-auto max-w-3xl text-center lg:mx-0 lg:text-left">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#a66cff]/30 bg-[#35126b]/20 px-4 py-2 text-sm text-[#e4d3ff] shadow-[inset_0_1px_0_rgba(255,255,255,.12)] backdrop-blur-xl"><Sparkles size={15} className="text-[#c28bff]"/><span>Building thoughtful digital experiences</span></div>
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[.28em] text-[#59dcff]">Senior Full Stack Developer</p>
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[.28em] text-[#59dcff]">Tech Lead · Full-Stack Developer</p>
           <h1 className="text-5xl font-semibold leading-[1.04] tracking-[-.055em] text-[#f7f5ff] sm:text-6xl lg:text-7xl xl:text-[5.2rem]">I turn complex ideas<span className="mt-2 block bg-gradient-to-r from-[#d9b5ff] via-[#a45cff] to-[#53dcff] bg-clip-text pb-2 text-transparent">into digital reality.</span></h1>
           <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-[#c4c5df] sm:text-lg lg:mx-0">I’m Niraj Patel — a developer focused on reliable web applications, polished interfaces, and e-commerce experiences that work as well as they look. Currently building with the team at <span className="font-semibold text-[#f4efff]">Hype Marketing Agency</span>.</p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
