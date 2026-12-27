@@ -32,21 +32,12 @@ export default function HeroArtwork() {
       aria-label="Futuristic developer portrait with a digital Earth and floating web, cloud, Kubernetes, mobile and server interfaces"
     >
       <div className="earth-aura" aria-hidden="true" />
-      <img className="earth-layer" src="/hero-earth.webp" alt="" aria-hidden="true" />
+      <img className="earth-layer" src="/hero-earth-avatar.svg" alt="" aria-hidden="true" />
       <div className="orbit-track orbit-track-one" aria-hidden="true" />
       <div className="orbit-track orbit-track-two" aria-hidden="true" />
       <div className="orbit-particle particle-one" aria-hidden="true" />
       <div className="orbit-particle particle-two" aria-hidden="true" />
       <div className="orbit-particle particle-three" aria-hidden="true" />
-
-      <div className="portrait-frame" aria-hidden="true">
-        <img
-          src="/hero-avatar.webp"
-          alt=""
-          className="developer-portrait"
-          draggable="false"
-        />
-      </div>
 
       <div className="float-panel code-panel" aria-hidden="true">
         <div className="panel-topline">
