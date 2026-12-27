@@ -22,14 +22,14 @@
 .earth-layer {
   position: absolute;
   z-index: -3;
-  top: 1%;
-  left: 6%;
-  width: 88%;
-  height: 88%;
+  top: 0;
+  left: 2%;
+  width: 96%;
+  height: 96%;
   object-fit: contain;
   user-select: none;
   pointer-events: none;
-  filter: drop-shadow(0 0 28px rgba(38, 187, 255, .24)) saturate(1.12);
+  filter: drop-shadow(0 0 34px rgba(38, 187, 255, .28)) saturate(1.16);
   animation: earth-drift 70s ease-in-out infinite alternate;
 }
 .orbit-track {
