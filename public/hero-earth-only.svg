@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" fill="none">
+<defs>
+  <radialGradient id="space" cx="50%" cy="42%" r="60%"><stop stop-color="#123d81" stop-opacity=".42"/><stop offset=".68" stop-color="#071534" stop-opacity=".42"/><stop offset="1" stop-color="#020611" stop-opacity="0"/></radialGradient>
+  <radialGradient id="planet" cx="37%" cy="28%" r="78%"><stop stop-color="#2878c8"/><stop offset=".42" stop-color="#103c79"/><stop offset=".8" stop-color="#071938"/><stop offset="1" stop-color="#020817"/></radialGradient>
+  <linearGradient id="rim" x1="90" y1="90" x2="630" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#dc4cff"/><stop offset=".46" stop-color="#8654fa"/><stop offset="1" stop-color="#27dbff"/></linearGradient>
+  <linearGradient id="continent" x1="170" y1="150" x2="560" y2="530" gradientUnits="userSpaceOnUse"><stop stop-color="#a1eaff" stop-opacity=".8"/><stop offset=".55" stop-color="#4ebdff" stop-opacity=".42"/><stop offset="1" stop-color="#8c6cff" stop-opacity=".32"/></linearGradient>
+  <linearGradient id="skin" x1="295" y1="210" x2="440" y2="460" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd5c0"/><stop offset=".55" stop-color="#d99a91"/><stop offset="1" stop-color="#8f5870"/></linearGradient>
+  <linearGradient id="hair" x1="270" y1="100" x2="485" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#2a2044"/><stop offset=".42" stop-color="#0c1024"/><stop offset="1" stop-color="#020611"/></linearGradient>
+  <linearGradient id="coat" x1="175" y1="500" x2="565" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#251b4d"/><stop offset=".38" stop-color="#0b1028"/><stop offset=".72" stop-color="#07152d"/><stop offset="1" stop-color="#030916"/></linearGradient>
+  <linearGradient id="coatEdge" x1="150" y1="530" x2="610" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#b54cff"/><stop offset=".52" stop-color="#5365ff"/><stop offset="1" stop-color="#35e2ff"/></linearGradient>
+  <linearGradient id="visor" x1="275" y1="290" x2="475" y2="355" gradientUnits="userSpaceOnUse"><stop stop-color="#a86aff" stop-opacity=".74"/><stop offset=".52" stop-color="#315da8" stop-opacity=".3"/><stop offset="1" stop-color="#37e2ff" stop-opacity=".6"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="10" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="shadow"><feGaussianBlur in="SourceAlpha" stdDeviation="8" result="blur"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="globeClip"><circle cx="360" cy="355" r="292"/></clipPath>
+</defs>
+<ellipse cx="360" cy="410" rx="335" ry="335" fill="url(#space)"/>
+<circle cx="360" cy="355" r="323" fill="none" stroke="url(#rim)" stroke-width="5" opacity=".82" filter="url(#glow)"/>
+<g class="globe-spin" clip-path="url(#globeClip)">
+  <circle cx="360" cy="355" r="292" fill="url(#planet)"/>
+  <ellipse cx="360" cy="355" rx="120" ry="292" stroke="#8adfff" stroke-opacity=".25" stroke-width="1.5"/>
+  <ellipse cx="360" cy="355" rx="220" ry="292" stroke="#8adfff" stroke-opacity=".16" stroke-width="1.2"/>
+  <ellipse cx="360" cy="355" rx="292" ry="92" stroke="#8adfff" stroke-opacity=".18" stroke-width="1.4"/>
+  <ellipse cx="360" cy="355" rx="292" ry="180" stroke="#8adfff" stroke-opacity=".18" stroke-width="1.4"/>
+  <path d="M115 254 140 217l45-24 37 5 20 31-23 25-3 31-34 18-9 35-40-10-25-41-11-37Zm80 94 34-19 35 10 23 32-18 38-23 25-7 46-26 26-21-41-23-47 8-35Zm198-181 34-24 48 13 21 37-26 23-41-8-30-19Zm40 93 48-22 52 19 42 43-24 39-50-7-21 31-47-3-24-39Zm-60 42 51 16 23 42-12 44-26 19-9 51-28 36-20-29-15-58-21-35 8-54Zm125 188 29 8 26 28-13 24-30-7-24-24Z" fill="url(#continent)" opacity=".72"/>
+  <g fill="#a7efff" opacity=".72">
+    <circle cx="182" cy="270" r="2"/><circle cx="207" cy="252" r="2.3"/><circle cx="230" cy="290" r="2"/><circle cx="284" cy="245" r="1.8"/><circle cx="405" cy="250" r="2"/><circle cx="460" cy="274" r="2.2"/><circle cx="508" cy="312" r="2"/><circle cx="389" cy="400" r="2"/><circle cx="431" cy="456" r="2.1"/><circle cx="472" cy="475" r="2"/><circle cx="525" cy="420" r="2"/><circle cx="320" cy="510" r="2"/>
+  </g>
+  <path d="M85 355h550M120 250h480M120 455h480" stroke="#61c9ff" stroke-opacity=".12"/>
+</g>
+<circle cx="360" cy="355" r="292" stroke="#7ddcff" stroke-opacity=".45" stroke-width="2"/>
+<ellipse cx="360" cy="372" rx="344" ry="205" transform="rotate(-18 360 372)" stroke="url(#rim)" stroke-width="2" stroke-opacity=".58"/>
+<ellipse cx="360" cy="355" rx="290" ry="290" fill="none" stroke="#9adfff" stroke-opacity=".16" stroke-dasharray="2 9"/>
+<g fill="#70ddff" filter="url(#glow)"><circle cx="155" cy="202" r="3"/><circle cx="590" cy="240" r="3"/><circle cx="565" cy="552" r="3"/></g>
+
+<style>
+.globe-spin{transform-origin:360px 355px;animation:globe-drift 52s linear infinite alternate}
+.avatar{animation:avatar-hover 8s ease-in-out infinite}
+@keyframes globe-drift{to{transform:rotate(1.6deg)}}
+@keyframes avatar-hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.globe-spin,.avatar{animation:none}}
+</style>
+</svg>
