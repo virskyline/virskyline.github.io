@@ -1,0 +1,85 @@
+.developer-orbit {
+  width: min(100%, 620px);
+  aspect-ratio: 1 / 1;
+  min-height: 340px;
+  isolation: isolate;
+  color: #d9f8ff;
+}
+.orbit-glow {
+  position:absolute; inset:18%; border-radius:50%; z-index:-2;
+  background:radial-gradient(circle,rgba(141,55,255,.28),rgba(0,188,255,.13) 48%,transparent 72%);
+  filter:blur(42px); animation:orbit-breathe 6s ease-in-out infinite alternate;
+}
+.orbit-ring {
+  position:absolute; inset:2.5%; border-radius:50%; z-index:-1;
+  border:2px solid transparent;
+  background:linear-gradient(#05091c,#05091c) padding-box,linear-gradient(125deg,#b64aff 4%,#7d39ef 34%,#29dfff 78%,#168bff) border-box;
+  box-shadow:0 0 22px rgba(170,65,255,.32),0 0 42px rgba(30,204,255,.18),inset 0 0 28px rgba(64,139,255,.1);
+  animation:ring-glow 5s ease-in-out infinite alternate;
+}
+.orbit-earth {
+  position:absolute; width:72%; height:72%; top:8%; left:14%; border-radius:50%;
+  display:grid; place-items:start center; padding-top:5%;
+  background:radial-gradient(ellipse at 50% 38%,rgba(25,102,170,.16),rgba(2,8,30,.04) 62%,transparent 70%);
+  border:1px dotted rgba(64,195,255,.22); opacity:.75;
+  box-shadow:inset 0 0 40px rgba(36,133,255,.13);
+  animation:earth-drift 18s linear infinite;
+}
+.portrait-frame {
+  position:absolute; z-index:1; inset:12% 13% 13%; overflow:hidden;
+  display:flex; align-items:center; justify-content:center;
+  border-radius:48% 48% 42% 42% / 44% 44% 36% 36%;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);
+}
+.developer-portrait {
+  width:100%; height:100%; object-fit:cover; object-position:center 28%;
+  filter:drop-shadow(0 0 24px rgba(117,62,255,.22));
+  animation:portrait-float 7s ease-in-out infinite;
+}
+.float-panel {
+  position:absolute; z-index:3; display:flex; flex-direction:column; gap:10px;
+  padding:13px 15px; color:#d8eaff; border:1px solid rgba(145,196,255,.48);
+  border-radius:14px; background:linear-gradient(145deg,rgba(21,25,65,.76),rgba(6,12,38,.58));
+  box-shadow:0 12px 35px rgba(0,0,0,.3),inset 0 1px rgba(255,255,255,.13),0 0 18px rgba(94,73,255,.12);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  font-size:9px; letter-spacing:.16em; color:#a8c8ed;
+}
+.panel-heading {display:flex;align-items:center;gap:9px;color:#e3c5ff}
+.code-panel {left:0;top:24%;width:35%;animation:panel-float-a 6s ease-in-out infinite}
+.code-lines {display:grid;gap:7px;padding-left:3px}
+.code-lines i,.browser-copy i,.browser-footer i {display:block;height:4px;border-radius:8px;background:linear-gradient(90deg,#a94dff,#39cfff);opacity:.8}
+.code-lines i:nth-child(1){width:80%}.code-lines i:nth-child(2){width:55%}.code-lines i:nth-child(3){width:92%}.code-lines i:nth-child(4){width:66%}.code-lines i:nth-child(5){width:42%}
+.browser-panel {right:0;top:26%;width:36%;animation:panel-float-b 7s ease-in-out infinite}
+.browser-dots {display:flex;gap:5px}.browser-dots i{width:6px;height:6px;border-radius:50%;background:#65dcff}
+.browser-content {display:flex;gap:8px}.browser-image{width:44%;height:42px;border-radius:5px;background:linear-gradient(145deg,rgba(95,90,255,.6),rgba(24,191,255,.2))}
+.browser-copy{flex:1;display:grid;align-content:center;gap:6px}.browser-copy i:nth-child(1){width:90%}.browser-copy i:nth-child(2){width:70%}.browser-copy i:nth-child(3){width:55%}
+.browser-footer{display:flex;gap:6px}.browser-footer i{height:5px;flex:1;opacity:.45}
+.phone-panel {left:2%;top:57%;align-items:center;animation:panel-float-b 6.5s ease-in-out infinite}
+.cloud-panel {right:8%;top:60%;align-items:center;animation:panel-float-a 7.5s ease-in-out infinite}
+.server-panel {right:0;top:45%;align-items:center;animation:panel-float-b 8s ease-in-out infinite}
+.tech-dock {
+  position:absolute;z-index:4;bottom:7%;left:50%;transform:translateX(-50%);
+  display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,25px);
+  width:max-content;max-width:75%;padding:12px 20px;border-top:1px solid rgba(111,202,255,.35);
+  color:#d3eaff;background:linear-gradient(90deg,transparent,rgba(5,14,42,.58),transparent);
+}
+.tech-dock span {display:grid;place-items:center;opacity:.86;filter:drop-shadow(0 0 8px rgba(71,190,255,.3))}
+.orbit-star {position:absolute;color:#d7b2ff;font-size:20px;opacity:.7}.star-one{left:17%;top:17%}.star-two{right:17%;top:17%;color:#62e7ff}
+@keyframes panel-float-a {0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-10px,0)}}
+@keyframes panel-float-b {0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,9px,0)}}
+@keyframes portrait-float {0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes earth-drift {to{transform:rotate(360deg)}}
+@keyframes orbit-breathe {to{opacity:.65;transform:scale(1.08)}}
+@keyframes ring-glow {to{filter:hue-rotate(18deg);opacity:.88}}
+@media(max-width:640px){
+ .developer-orbit{min-height:300px;width:100%}
+ .float-panel{padding:9px 10px;border-radius:10px;gap:7px;font-size:8px}
+ .code-panel{left:-1%;width:34%}.browser-panel{right:-1%;width:36%}
+ .phone-panel{left:0;top:59%}.server-panel{right:-1%;top:47%}
+ .tech-dock{bottom:6%;gap:13px;padding:9px 12px}
+ .tech-dock svg{width:16px;height:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ .orbit-glow,.orbit-ring,.orbit-earth,.developer-portrait,.float-panel{animation:none!important}
+}
