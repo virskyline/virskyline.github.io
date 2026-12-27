@@ -1,110 +1,34 @@
-import React, { useRef } from "react";
-import { Canvas, useFrame } from "@react-three/fiber";
-import { Environment, Float, MeshDistortMaterial, Sparkles } from "@react-three/drei";
-import * as THREE from "three";
+import React from "react";
+import { Code2, Cloud, Server, Smartphone, ShieldCheck, Layers3 } from "lucide-react";
 
-function GlassCore() {
-  const core = useRef<THREE.Mesh>(null);
-  const shell = useRef<THREE.Mesh>(null);
-  const ring = useRef<THREE.Group>(null);
-
-  useFrame((state, delta) => {
-    const pointer = state.pointer;
-    if (core.current) {
-      core.current.rotation.y += delta * 0.12;
-      core.current.rotation.x = THREE.MathUtils.damp(core.current.rotation.x, pointer.y * 0.16, 3, delta);
-      core.current.position.x = THREE.MathUtils.damp(core.current.position.x, pointer.x * 0.12, 3, delta);
-    }
-    if (shell.current) {
-      shell.current.rotation.y -= delta * 0.08;
-      shell.current.rotation.z += delta * 0.035;
-    }
-    if (ring.current) {
-      ring.current.rotation.x = 0.82 + pointer.y * 0.08;
-      ring.current.rotation.y += delta * 0.07;
-    }
-  });
-
-  return (
-    <group>
-      <Float speed={1.1} rotationIntensity={0.12} floatIntensity={0.22}>
-        <mesh ref={shell} scale={1.48}>
-          <icosahedronGeometry args={[1, 4]} />
-          <meshPhysicalMaterial
-            color="#3781fc"
-            metalness={0.08}
-            roughness={0.12}
-            transmission={0.92}
-            thickness={1.6}
-            ior={1.34}
-            clearcoat={1}
-            clearcoatRoughness={0.08}
-            attenuationColor="#1951fc"
-            attenuationDistance={2.4}
-            transparent
-            opacity={0.92}
-          />
-        </mesh>
-        <mesh ref={core} scale={0.9}>
-          <icosahedronGeometry args={[1, 5]} />
-          <MeshDistortMaterial
-            color="#0b2cb1"
-            roughness={0.16}
-            metalness={0.24}
-            distort={0.22}
-            speed={1.1}
-            radius={1}
-            clearcoat={1}
-            clearcoatRoughness={0.12}
-          />
-        </mesh>
-        <mesh scale={0.53}>
-          <icosahedronGeometry args={[1, 3]} />
-          <meshPhysicalMaterial
-            color="#cbe9fd"
-            emissive="#1951fc"
-            emissiveIntensity={0.55}
-            roughness={0.18}
-            metalness={0.35}
-            clearcoat={1}
-          />
-        </mesh>
-      </Float>
-      <group ref={ring} rotation={[0.82, 0, -0.28]}>
-        <mesh>
-          <torusGeometry args={[1.95, 0.012, 12, 180]} />
-          <meshBasicMaterial color="#78c1fc" transparent opacity={0.52} />
-        </mesh>
-        <mesh rotation={[0.12, 0.18, 0.14]}>
-          <torusGeometry args={[2.12, 0.006, 8, 180]} />
-          <meshBasicMaterial color="#cbe9fd" transparent opacity={0.28} />
-        </mesh>
-      </group>
-      <Sparkles count={46} scale={5.8} size={2.2} speed={0.22} opacity={0.62} color="#cbe9fd" />
-      <pointLight color="#78c1fc" intensity={16} distance={6} position={[2.2, 1.8, 2.5]} />
-      <pointLight color="#1951fc" intensity={20} distance={7} position={[-2.2, -1.4, -1.8]} />
-    </group>
-  );
-}
+const tech = [
+  { label: "React", icon: Layers3 },
+  { label: "APIs", icon: Code2 },
+  { label: "Cloud", icon: Cloud },
+  { label: "Linux", icon: Server },
+  { label: "Mobile", icon: Smartphone },
+  { label: "Security", icon: ShieldCheck },
+];
 
 export default function HeroArtwork() {
   return (
-    <div className="pointer-events-none relative h-[340px] w-full sm:h-[440px] lg:h-[560px]" aria-label="Abstract blue liquid-glass 3D artwork">
-      <div className="absolute inset-[15%] rounded-full bg-[#1951fc]/20 blur-[90px]" />
-      <Canvas
-        dpr={[1, 1.6]}
-        camera={{ position: [0, 0, 6.5], fov: 38 }}
-        gl={{ alpha: true, antialias: true, powerPreference: "low-power" }}
-        fallback={<div className="h-full w-full rounded-full bg-[radial-gradient(circle,rgba(120,193,252,.25),transparent_65%)]" />}
-      >
-        <ambientLight intensity={0.7} />
-        <directionalLight position={[4, 5, 5]} intensity={2.1} color="#ffffff" />
-        <directionalLight position={[-4, -2, 3]} intensity={1.5} color="#78c1fc" />
-        <Environment preset="city" />
-        <GlassCore />
-      </Canvas>
-      <div className="absolute bottom-[8%] left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#cbe9fd]/20 bg-[#03195b]/30 px-4 py-2 text-[10px] tracking-[.24em] text-[#cbe9fd]/80 backdrop-blur-xl">
-        DESIGN · CODE · SHIP
+    <div className="hero-art relative mx-auto aspect-square w-full max-w-[650px]" aria-label="Neon developer illustration with floating code, browser, cloud and server panels">
+      <div className="hero-art-glow" aria-hidden="true" />
+      <img
+        src="/hero-developer-neon.svg"
+        alt="Stylized developer portrait surrounded by a digital Earth, code interface, browser, cloud, server and technology symbols"
+        className="hero-art-image relative z-10 h-full w-full object-contain"
+        fetchPriority="high"
+      />
+      <div className="hero-float hero-code absolute left-0 top-[27%] z-20 hidden rounded-2xl border border-fuchsia-300/40 bg-[#090d25]/75 p-3 text-fuchsia-100 shadow-[0_0_35px_rgba(168,85,247,.2)] backdrop-blur-xl sm:block">
+        <div className="flex items-center gap-2 text-[10px] uppercase tracking-[.2em]"><Code2 size={13}/> clean code</div>
+        <div className="mt-2 font-mono text-[10px] leading-5 text-violet-200/80">const build = () =&gt; {"{"}<br/>&nbsp; shipIdeas();<br/>{"}"}</div>
+      </div>
+      <div className="hero-float hero-cloud absolute right-0 top-[58%] z-20 hidden items-center gap-2 rounded-xl border border-cyan-300/40 bg-[#07152d]/80 px-3 py-2 text-xs text-cyan-100 shadow-[0_0_30px_rgba(34,211,238,.15)] backdrop-blur-xl sm:flex">
+        <Cloud size={16}/> Cloud deployed
+      </div>
+      <div className="absolute bottom-[4%] left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 rounded-full border border-cyan-200/20 bg-[#07152d]/65 px-4 py-2 text-cyan-100/80 shadow-xl backdrop-blur-xl">
+        {tech.map(({label, icon: Icon}) => <span key={label} title={label} className="transition hover:-translate-y-1 hover:text-fuchsia-200"><Icon size={15}/></span>)}
       </div>
     </div>
   );
