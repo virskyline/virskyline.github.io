@@ -1,5 +1,6 @@
 import React from "react";
 import { CloudUpload, Code2, Layers3, Monitor, Smartphone, ShieldCheck, Server, Globe2 } from "lucide-react";
+import "./HeroArtwork.css";
 
 const tech = [
   { Icon: Monitor, label: "Web" },
