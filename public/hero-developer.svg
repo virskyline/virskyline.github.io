@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08051d"/><stop offset=".55" stop-color="#10134a"/><stop offset="1" stop-color="#04213c"/></linearGradient>
+ <linearGradient id="hood" x2="1" y2="1"><stop stop-color="#211342"/><stop offset=".5" stop-color="#090d27"/><stop offset="1" stop-color="#06314a"/></linearGradient>
+ <linearGradient id="skin" x2="1" y2="1"><stop stop-color="#ffd0b6"/><stop offset="1" stop-color="#9a5b65"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#1a1435"/><stop offset="1" stop-color="#020611"/></linearGradient>
+ <linearGradient id="rim"><stop stop-color="#c34cff"/><stop offset="1" stop-color="#27dfff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+ <pattern id="pixels" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0h2v2H0z" fill="#53dfff" opacity=".45"/></pattern>
+</defs>
+<rect width="900" height="900" fill="url(#bg)"/>
+<circle cx="450" cy="425" r="360" fill="none" stroke="url(#rim)" stroke-width="8" opacity=".9"/>
+<circle cx="450" cy="425" r="310" fill="url(#pixels)" opacity=".28"/>
+<ellipse cx="450" cy="790" rx="310" ry="100" fill="#20cfff" opacity=".15" filter="url(#glow)"/>
+<!-- shoulders and hoodie -->
+<path d="M100 900Q125 690 260 620Q335 570 450 585Q590 565 680 640Q790 720 820 900Z" fill="url(#hood)" stroke="#3855a1" stroke-width="5"/>
+<path d="M270 670Q250 545 340 500Q430 455 535 500Q650 540 630 680L600 900H290Z" fill="#080b20" stroke="#5e43a7" stroke-width="6"/>
+<path d="M315 620Q350 520 450 535Q560 520 600 630L560 900H340Z" fill="url(#hood)"/>
+<path d="M360 610Q450 660 540 610" fill="none" stroke="#a54dff" stroke-width="9" opacity=".7"/>
+<!-- neck -->
+<path d="M375 470H520V590Q450 650 375 585Z" fill="url(#skin)"/>
+<!-- face -->
+<path d="M300 280Q310 145 455 145Q610 150 610 320L580 465Q550 560 455 570Q350 550 320 455Z" fill="url(#skin)"/>
+<!-- hair silhouette -->
+<path d="M290 350Q240 220 330 140Q385 65 510 105Q650 125 650 270L610 360L590 270Q560 220 510 225Q430 270 355 240L330 360Z" fill="url(#hair)" stroke="#7646c6" stroke-width="8"/>
+<path d="M295 245Q325 120 445 110Q545 90 620 200Q540 165 480 210Q400 270 310 255Z" fill="#11122f"/>
+<!-- glasses -->
+<g fill="#071329" stroke="#6bcfff" stroke-width="7"><rect x="325" y="330" width="125" height="72" rx="20"/><rect x="470" y="330" width="125" height="72" rx="20"/><path d="M450 355Q460 345 470 355" fill="none"/></g>
+<path d="M370 440Q450 465 525 438" fill="none" stroke="#693c54" stroke-width="8" stroke-linecap="round"/>
+<!-- neon hoodie seams -->
+<path d="M145 790Q210 660 320 635M755 790Q680 660 580 635" fill="none" stroke="url(#rim)" stroke-width="8" opacity=".8"/>
+<path d="M390 610V820M510 610V820" stroke="#42dfff" stroke-width="5" opacity=".45"/>
+<path d="M220 300l30 -12M680 340l30 8M185 510l22 4" stroke="#c77bff" stroke-width="4"/>
+<g fill="#65e7ff" opacity=".7"><circle cx="170" cy="190" r="4"/><circle cx="720" cy="180" r="5"/><circle cx="760" cy="480" r="3"/><circle cx="190" cy="650" r="4"/></g>
+</svg>

@@ -1,35 +1,41 @@
 import React from "react";
-import { Code2, Cloud, Server, Smartphone, ShieldCheck, Layers3 } from "lucide-react";
+import { CloudUpload, Code2, Layers3, Monitor, Smartphone, ShieldCheck, Server, Globe2 } from "lucide-react";
+import "./HeroArtwork.css";
 
 const tech = [
-  { label: "React", icon: Layers3 },
-  { label: "APIs", icon: Code2 },
-  { label: "Cloud", icon: Cloud },
-  { label: "Linux", icon: Server },
-  { label: "Mobile", icon: Smartphone },
-  { label: "Security", icon: ShieldCheck },
+  { Icon: Monitor, label: "Web" },
+  { Icon: Smartphone, label: "Mobile" },
+  { Icon: Layers3, label: "Architecture" },
+  { Icon: CloudUpload, label: "Cloud" },
+  { Icon: ShieldCheck, label: "Security" },
 ];
 
 export default function HeroArtwork() {
   return (
-    <div className="hero-art relative mx-auto aspect-square w-full max-w-[650px]" aria-label="Neon developer illustration with floating code, browser, cloud and server panels">
-      <div className="hero-art-glow" aria-hidden="true" />
-      <img
-        src="/hero-developer-neon.svg"
-        alt="Stylized developer portrait surrounded by a digital Earth, code interface, browser, cloud, server and technology symbols"
-        className="hero-art-image relative z-10 h-full w-full object-contain"
-        fetchPriority="high"
-      />
-      <div className="hero-float hero-code absolute left-0 top-[27%] z-20 hidden rounded-2xl border border-fuchsia-300/40 bg-[#090d25]/75 p-3 text-fuchsia-100 shadow-[0_0_35px_rgba(168,85,247,.2)] backdrop-blur-xl sm:block">
-        <div className="flex items-center gap-2 text-[10px] uppercase tracking-[.2em]"><Code2 size={13}/> clean code</div>
-        <div className="mt-2 font-mono text-[10px] leading-5 text-violet-200/80">const build = () =&gt; {"{"}<br/>&nbsp; shipIdeas();<br/>{"}"}</div>
+    <div className="developer-orbit relative isolate w-full" aria-label="Developer portrait surrounded by floating technology panels">
+      <div className="orbit-glow" aria-hidden="true"/>
+      <div className="orbit-ring" aria-hidden="true"/>
+      <div className="orbit-earth" aria-hidden="true"><Globe2 className="h-10 w-10 text-[#55dfff]/60"/></div>
+      <div className="portrait-frame">
+        <img src="/hero-developer.svg" alt="Pixel-art developer portrait with neon purple and cyan lighting" className="developer-portrait" />
       </div>
-      <div className="hero-float hero-cloud absolute right-0 top-[58%] z-20 hidden items-center gap-2 rounded-xl border border-cyan-300/40 bg-[#07152d]/80 px-3 py-2 text-xs text-cyan-100 shadow-[0_0_30px_rgba(34,211,238,.15)] backdrop-blur-xl sm:flex">
-        <Cloud size={16}/> Cloud deployed
+      <div className="float-panel code-panel" aria-hidden="true">
+        <div className="panel-heading"><Code2 size={22}/><span>CODE / BUILD</span></div>
+        <div className="code-lines"><i/><i/><i/><i/><i/></div>
       </div>
-      <div className="absolute bottom-[4%] left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 rounded-full border border-cyan-200/20 bg-[#07152d]/65 px-4 py-2 text-cyan-100/80 shadow-xl backdrop-blur-xl">
-        {tech.map(({label, icon: Icon}) => <span key={label} title={label} className="transition hover:-translate-y-1 hover:text-fuchsia-200"><Icon size={15}/></span>)}
+      <div className="float-panel browser-panel" aria-hidden="true">
+        <div className="browser-dots"><i/><i/><i/></div>
+        <div className="browser-content"><div className="browser-image"/><div className="browser-copy"><i/><i/><i/></div></div>
+        <div className="browser-footer"><i/><i/><i/></div>
       </div>
+      <div className="float-panel phone-panel" aria-hidden="true"><Smartphone size={27}/><span>APP</span></div>
+      <div className="float-panel cloud-panel" aria-hidden="true"><CloudUpload size={29}/><span>DEPLOY</span></div>
+      <div className="float-panel server-panel" aria-hidden="true"><Server size={28}/><span>VPS / CLOUD</span></div>
+      <div className="tech-dock" aria-label="Web, mobile, architecture, cloud and security">
+        {tech.map(({Icon,label}) => <span key={label} title={label}><Icon size={19}/></span>)}
+      </div>
+      <span className="orbit-star star-one" aria-hidden="true">＋</span>
+      <span className="orbit-star star-two" aria-hidden="true">＋</span>
     </div>
   );
 }
